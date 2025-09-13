@@ -1,0 +1,575 @@
+*{
+   margin: 0;
+   padding:0;
+   box-sizing: border-box;
+   scroll-behavior: smooth;
+   font-family: 'Poppins', sans-serif;
+}
+body, html {
+   width: 100%;
+   overflow-x: hidden; 
+}
+.logo img{
+   width:200px;
+   height:50px;
+}
+header {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 7px 20px; 
+   position: fixed;
+   background-color: #1c1c1c;
+   width: 100%;
+   left: 0; 
+   right: 0; 
+   z-index: 999;
+}
+
+
+.main{
+   margin-right:50px; 
+   display: flex;
+   flex-wrap: nowrap;
+}
+.main a{
+   margin-left:50px;
+   color:#fff;
+   text-decoration: none;
+   font-size: 1em;
+   font-weight: 700;
+   transition: 0.4s;
+}
+.main a:hover{
+   color:#028dff;
+}
+.icon{
+   display: flex;
+   flex-wrap: nowrap;
+}
+.icon a{
+   margin-left:20px;
+   color:#fff;
+   font-size: 1.2em;
+   font-weight: 700;
+   z-index: 1000;
+}
+.icon a:hover{
+   color:#028dff;
+} 
+
+section{
+   padding:100px 150px;
+}
+.Home {
+   width: 100%;
+   color: #fff;
+   padding: 250px 20px; 
+   min-height: 100vh;
+   background-image: url("https://hips.hearstapps.com/hmg-prod/images/dior-joaillerie-rose-des-vents-cara-delevingne-calexi-pissourios-8-1570030179.jpg?crop=1xw:0.4500822067957618xh;center,top&resize=1200:*");
+   background-size: cover;
+   background-repeat: no-repeat;
+   background-attachment: fixed;
+   background-position: center; 
+}
+
+.win{
+   font-size: 1em;
+   font-weight: 700;
+   color:#fff;
+   margin-bottom: 10px;
+}
+.New{
+   color:#076abb;
+   font-size: 2.5em;
+   font-weight: 800;
+   margin-bottom: 10px;
+}
+.the{
+   margin-bottom:30px;
+   color:#fff;
+   font-size: 1em;
+   font-weight: 500;
+}
+.ptn a{
+   font-size: 1em;
+   font-weight: 700;
+   border:solid 2px #076abb;
+   padding: 10px;
+   color:#fff;
+   text-decoration: none;
+   
+}
+.ptn{
+   width:fit-content;
+   transition: 0.4s;
+   margin-bottom:100px;
+}
+.ss{
+   font-size: 0.9em;
+} 
+.ptn:hover{
+   transform:scale(0.9);
+}
+.Home .sh{
+   margin-left: 71em;
+   background:transparent;
+   border:solid 2px #fff;
+   text-decoration: none;
+   color:#fff;
+   padding:15px 18px;
+   border-radius: 50%;
+   transition: 0.2s;
+}
+.sh:hover{
+   background-color:#076abb;
+}
+
+
+.title{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   font-size: 20px;
+   font-weight: 800;
+   color: #1c1c1c;
+   margin-bottom:70px;
+}
+.title span{
+   margin-left:10px;
+   color:#076abb;
+}
+.content{
+   display: flex;
+   flex-direction: row;
+   flex-wrap: wrap;
+   justify-content: center; 
+    /* justify-content: space-between; */
+   align-items: center;
+}
+.card{
+   position: relative;
+   width:240px;
+   min-height:100px;
+   box-shadow: 0  0 10px 5px #bbb6b6; 
+   transition:0.7s;
+   margin-bottom: 50px;
+   border: solid 2px #076abb; 
+   margin-left: 21px; 
+}
+.card:hover{
+   transform: scale(0.9);
+}
+.img img{
+   width:100%;
+}
+.stars{
+   display: flex;
+   justify-content: space-between;
+   align-items: end;
+   padding:5px 10px;
+   
+}
+.stars .star{
+   font-size: 1.2em;
+   color:#ff8c00;
+}
+.hert{
+   font-size: 1.2em;
+}
+.hert:hover{
+   color: #ee1c47;
+}
+.shop .text{
+   padding:5px 10px;
+   font-size: 1em;
+   font-weight: 500;
+}
+.shop .cost{
+   padding:5px 10px;
+   font-size:1em ;
+   font-weight: 700;
+}
+.shop h5{
+   position: absolute;
+   top: 2%;
+   left:7px;
+   background-color: #076abb;
+   width: fit-content;
+   padding:10px;
+   font-size: 1em;
+   font-weight: 700;
+   color:#fff;
+   border-radius:6px
+}  
+
+
+.reviews{
+   background-color: #cfc7c7;
+   text-align: center;
+}
+.reviews h2{
+   font-size: 1.6em;
+   font-weight: 700;
+   margin-bottom:10px;
+}
+.reviews img{
+   width: 100px;
+   height:102px;
+   border-radius:50%;
+   margin-bottom: 10px;
+}
+.reviews .text{
+   line-height: 22px;
+   margin-bottom: 10px;
+   color:#1c1c1c
+}
+.reviews h3{
+   font-size: 1.3em;
+   font-weight: 700;
+   color:#1c1c1c;
+}
+.reviews p{
+   font-size: 1em;
+   font-weight: 500;
+   margin-top: 5px;
+   color:#1c1c1c
+}
+
+.new{
+   padding:50px 50px;
+}
+.new .title{
+   font-size: 2em;
+   margin-bottom: 50px;
+}
+.new .content{
+   justify-content: center;
+   align-items: center;
+}
+.new .card{
+   border: none;
+   box-shadow: none;
+   width:390px; 
+}
+.new .card:hover{
+   transform: none;
+}
+.new p{
+   font-size: 0.9em;
+   font-weight: 500;
+   color:#1c1c1c;
+   line-height:25px
+}
+.new h3{
+   font-size: 1em;
+   font-weight: 700;
+   color:black;
+   margin-bottom:5px;
+   margin-top: 10px;
+}
+.new h5{
+   color:#1c1c1c;
+   font-size: 0.9em;
+   font-weight: 600;
+   margin-top:10px;
+}
+
+
+.kumo {
+   background-color: #858585;
+   display: flex;
+   justify-content: space-between;
+   flex-direction: row;
+   flex-wrap: wrap;
+}
+
+.one, .tow {
+   flex: 1 1 200px; 
+   min-width: 200px; 
+   margin: 10px;
+}
+
+.one .logo {
+   width: 100%;
+   height: 50px;
+}
+
+.one .tex, .tow p {
+   line-height: 25px;
+   font-size: 0.9em;
+   font-weight: 500;
+}
+
+.one .tex span {
+   display: inline-block;
+   margin-top: 10px;
+   margin-bottom: 10px;
+}
+
+.one .icons a {
+   color: #101111;
+   font-size: 1.2em;
+   margin: 20px 15px 20px 0;
+}
+
+.tow h2 {
+   text-transform: uppercase;
+   font-size: 1em;
+   margin-bottom: 15px;
+}
+
+.tow p {
+   margin-bottom: 15px;
+   font-size: 0.9em;
+}
+
+
+.foot{
+   padding:25px 100px;
+   background-color: #fff;
+   font-size: 1.2em;
+   /* display: flex;
+   flex-wrap: nowrap;
+    text-align: center; */
+   text-align: center;
+}
+.foot h3 span{
+   color:#076abb;
+   font-size: 1.2em;
+   font-weight: 700;
+   display: inline-block;
+   margin-left: 5px;
+}
+
+.menu-box{
+   background-color:#076abbad;
+   width: 136px;
+   min-height: 100vh;
+   z-index: 999;
+   position: fixed;
+   /* right: -19px; */
+   top: -20px;
+   margin: 20px;
+   padding: 23px;
+   transition: 0.3s;
+   /* right: -215px; */
+   padding: 85px;
+   padding-left: 45px;
+   /* display: none; */
+}
+.menu-box a{
+   margin-top: 12px;
+   margin-left: 0px;
+   color:#fff;
+   text-decoration: none;
+   font-size: 1em;
+   font-weight: 700;
+   transition: 0.4s;
+   display: flex;
+}
+.menu{
+   display: none;
+}
+
+
+@media(max-width:992px){
+   .Home {
+      padding: 250px 50px;
+   }
+   .Home .sh{
+      display: none;
+   }
+   .logo img{
+      width:150px;
+      height:40px;
+   }
+   .main{
+      font-size: 1em;
+   }
+   .main a{
+      margin-left: 40px; 
+   }
+   .icon a{
+      font-size: 0.9em;
+   }
+   .win , .he{
+      font-size: 0.9em;
+   }
+   .New{
+      font-size: 2em;
+   }
+   .ptn{
+      font-size: 0.9em;
+   }
+   .title{
+      font-size:1.7em;
+   }
+   .shop{
+      padding:100px 100px;
+   }
+   .card{
+      width:200px;
+   }
+   .reviews h2{
+      font-size: 1.3em;
+   }
+   .reviews .text{
+      font-size: 0.9em;
+   }
+   .reviews h3{
+   font-size: 1.3em;
+   }
+   .reviews p{
+      font-size: 0.9em;
+   }
+   .new .title{
+      font-size: 1.7em;
+   }
+   .new .content{
+      flex-direction: column;
+   }
+   .kumo{
+      padding:100px 50px;
+   }
+   .kumo .one img{
+      width:135px;
+      height:40px
+   }
+   .kumo .tex{
+      font-size: 0.8em;
+   }
+   .kumo .icons{
+      display: flex;
+      flex-wrap: nowrap;
+      font-size: 0.8em;
+   }
+   .tow{
+      margin-left:40px
+   }
+   .tow h2{
+      font-size: 0.9em;
+   }
+   .tow p{
+      font-size:0.8em;
+   }
+   .foot h3{
+      font-size: 0.9em;
+   }
+   .main a:hover{
+      color:#fff;
+   }
+   .icon a:hover{
+      color:#fff;
+   }
+   .ptn:hover{
+      transform:none;
+   }
+   .card:hover{
+      transform: none;
+   }
+}
+
+
+@media(max-width:877px)
+{
+   .Home {
+      padding: 250px 80px;
+   }
+   .main{
+      font-size:0.8em;
+   }
+   .main a{
+      margin-left: 30px;
+   }
+   .card{
+      width:150px;
+   }
+   .card .stars{
+      font-size: 0.7em;
+   }
+   .card .text{
+      font-size: 0.8em;
+   }
+   .card .cost{
+      font-size: 0.8em;
+   }
+} 
+
+
+@media(max-width:767px)
+{
+   .main{
+      font-size: 12px;
+      margin-left: 45px;
+   }
+   .main a{
+      margin-left: 20px;
+   }
+   .content{
+      flex-direction: column;
+   }
+   .card{
+      width:250px;
+   }
+   .card .stars{
+      font-size:0.9em;
+   }
+   .card .hert{
+      font-size: 1.2em;
+   }
+   .card .text{
+      font-size:1.1em;
+   }
+   .card .cost{
+      font-size:1em ; 
+   }
+   .Home {
+      padding: 250px 80px;
+   }
+}  
+
+@media(max-width:640px){
+   .main{
+      display: none;
+   }
+   .menu{
+      display: block;
+   }
+   .Home {
+      padding: 250px 30px;
+   }
+   section {
+      padding: 100px 20px;
+   }
+   .title{
+      font-size:25px;
+   }
+   .shop {
+      padding: 100px 65px;
+   }
+}
+@media(max-width:515px){
+   .shop .title{
+      font-size:20px;
+      border: #028dff solid 2px;
+      border-radius: 4px;
+   }
+   .new {
+      padding: 50px 10px;
+   }
+   
+}
+@media(max-width:455px){
+   .shop .title{
+      font-size:16px;
+   }
+}
+@media(max-width:430px){
+   .new .card {
+      width: 300px;
+   } 
+      .foot h3{
+      font-size: 15px;
+   }
+}
